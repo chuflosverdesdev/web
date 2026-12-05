@@ -124,7 +124,8 @@ const galleryFiles = [
   'chinatos-bar-2.jpg',
   'chinatos-bar-3.jpg',
   'chinatos-bar-4.jpg',
-  'chinatos-bar-5.jpg'
+  'chinatos-bar-5.jpg',
+  'chinatos-bar-6.jpg'
 ];
 
 const galleryFilesUnified = [...new Set(galleryFiles)];
