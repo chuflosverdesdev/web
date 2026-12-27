@@ -195,14 +195,14 @@ const navigateGalleryByKeyboard = (event) => {
 document.addEventListener('keydown', navigateGalleryByKeyboard);
 
 const floatingBrand = document.querySelector('.floating-brand');
-const bandSection = document.querySelector('#banda');
+const firstSection = document.querySelector('.hero + section');
 const siteHeader = document.querySelector('.site-header');
 
-if (floatingBrand && bandSection) {
+if (floatingBrand && firstSection) {
   const updateFloatingBrand = () => {
     const headerBottom = siteHeader ? siteHeader.getBoundingClientRect().bottom : 0;
-    const reachedBand = bandSection.getBoundingClientRect().top <= headerBottom + 1;
-    floatingBrand.classList.toggle('is-hidden', !reachedBand);
+    const reachedFirst = firstSection.getBoundingClientRect().top <= headerBottom + 1;
+    floatingBrand.classList.toggle('is-hidden', !reachedFirst);
   };
   updateFloatingBrand();
   window.addEventListener('scroll', updateFloatingBrand, { passive: true });

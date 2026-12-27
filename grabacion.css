@@ -1,0 +1,31 @@
+/* El disco como protagonista: portada, fotos de la grabación y aviso. */
+#cocinando{scroll-margin-top:92px}
+.hero-disco{margin:0 0 18px;font:clamp(40px,4.6vw,68px)/.95 var(--display);letter-spacing:-.03em;color:var(--paper);text-shadow:4px 4px 0 var(--black)}
+.hero .hero-copy{max-width:305px}
+.hero .hero-intro{font-size:15px;text-shadow:0 0 8px var(--black),0 0 3px var(--black)}
+.cooking .cooking-copy{font-size:15px}
+.cooking .process-item p{font-size:13px}
+.recording-photos{position:relative;z-index:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:34px 30px;margin-top:64px}
+.recording-photos .member-photo{grid-column:span 2;height:auto;aspect-ratio:4/5;transform:rotate(1deg)}
+.recording-photos .member-photo:nth-child(even){transform:rotate(-1.2deg)}
+.recording-photos .ancha{grid-column:span 4;aspect-ratio:auto}
+.recording-photos .todos{grid-column:1/-1;aspect-ratio:2/1}
+.recording-photos .member-photo img{filter:contrast(1.08) saturate(.9)}
+.recording-photos .member-photo.todos{transform:rotate(-.4deg)}
+.coming-soon{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:24px 40px;margin-top:64px;padding:34px 38px;background:var(--black);color:var(--paper);border:6px solid var(--paper);box-shadow:10px 10px 0 var(--green)}
+.coming-soon p{margin:0;font-size:15px}
+.coming-soon .coming-soon-title{margin-bottom:12px;font:clamp(34px,4.6vw,66px)/.95 var(--display);letter-spacing:-.03em;color:var(--green)}
+.coming-soon .sticker-link{flex:none;margin:0;color:var(--black);font-size:13px}
+@media(max-width:760px){
+  .hero{min-height:0;padding:0 0 64px;background:var(--black)}
+  .hero:before,.hero:after{display:none}
+  .magnific-hero{position:relative;inset:auto;aspect-ratio:1}
+  .hero .hero-copy{max-width:none;margin:0;padding:26px 6vw 0;background:none;border:0;box-shadow:none}
+  #cocinando{scroll-margin-top:76px}
+  .cooking .process-item p{font-size:14px}
+  .recording-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px;margin-top:44px}
+  .recording-photos .member-photo{grid-column:span 1}
+  .recording-photos .ancha,.recording-photos .todos{grid-column:1/-1}
+  .recording-photos .ancha{order:-1;aspect-ratio:3/2}
+  .coming-soon{flex-direction:column;align-items:flex-start;margin-top:44px;padding:26px 22px;box-shadow:6px 6px 0 var(--green)}
+}
